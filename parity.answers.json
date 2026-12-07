@@ -1,0 +1,328 @@
+{
+  "crush": {
+    "files": {
+      ".github/workflows/check.yaml": {
+        "666a88ce6675": [
+          {
+            "why": "crush-lint has no integration suite and no ESLint port to check for parity",
+            "verdict": "project",
+            "behavior": "which checks gate a crush-lint release"
+          }
+        ]
+      },
+      ".gitignore": {
+        "0542e0701a97": [
+          {
+            "why": "crush-lint is recorded by crush, whose record folder is .crush; the swap turns it into a folder nothing writes",
+            "verdict": "project",
+            "behavior": "ignoring the record crush writes when crush-lint records its rules"
+          }
+        ]
+      },
+      "LICENSE": {
+        "5b23993042cc": [
+          {
+            "why": "crush-lint ports no ESLint, eslint-scope or StrykerJS code, so it carries none of their notices",
+            "verdict": "project",
+            "behavior": "the notices the published package carries"
+          }
+        ]
+      },
+      "README.md": {
+        "03e964a0d350": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "32a01b1c2922": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "376f0c574fa1": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "3bc3af1f8e7b": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "42622ef9c36b": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "46fa2a2d0f26": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "7785472c7d06": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "7943b989e64a": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "7b11d1e84067": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "94f1cbd24e6b": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "95409246417f": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "aab2e8714e43": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "adadedf8d37a": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "c151a3bfd496": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "c62b53553504": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "d17673e84edd": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "f7930023f2be": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ]
+      },
+      "package.json": {
+        "134de08b134e": [
+          {
+            "why": "crush-lint is its own package with its own version line and purpose",
+            "verdict": "project",
+            "behavior": "the version and description npm shows for crush-lint"
+          }
+        ],
+        "1a70deda35fa": [
+          {
+            "why": "crush-lint ports no StrykerJS mutators and lints with oxlint alone, so it needs neither",
+            "verdict": "project",
+            "behavior": "the dev tools crush-lint builds and tests with"
+          }
+        ],
+        "3e213d410ea9": [
+          {
+            "why": "crush-lint rules run inside Oxlint and need no runtime dependencies of their own",
+            "verdict": "project",
+            "behavior": "crush-lint runtime dependencies"
+          }
+        ],
+        "469352c30517": [
+          {
+            "why": "crush-lint exports one Oxlint plugin; reporter, hints, api and task-meta are crush entry points",
+            "verdict": "project",
+            "behavior": "what a consumer can import from @whaaaley/crush-lint"
+          }
+        ],
+        "63639695e452": [
+          {
+            "why": "crush-lint keeps no Drizzle schema and ports no ESLint code, and records itself with the published crush",
+            "verdict": "project",
+            "behavior": "the dev tools crush-lint builds and tests with"
+          }
+        ],
+        "77228e8eb42a": [
+          {
+            "why": "crush-lint records itself through the installed crush reporters, and has no integration, stresses or parity suites",
+            "verdict": "project",
+            "behavior": "the tasks crush-lint offers its contributors"
+          }
+        ],
+        "b2550a51975e": [
+          {
+            "why": "crush-lint rules are written against the Oxlint plugin API of Vite+ 1.9, the release they are proven on",
+            "verdict": "project",
+            "behavior": "which Vite+ releases a consumer can run crush-lint under"
+          }
+        ],
+        "fc8ee79c1dfd": [
+          {
+            "why": "crush-lint ships no migrations, ported licenses, skill or references, only its built dist",
+            "verdict": "project",
+            "behavior": "which files the published package carries"
+          }
+        ]
+      },
+      "scripts/check": {
+        "450984083a4d": [
+          {
+            "why": "crush-lint has no integration suite",
+            "verdict": "project",
+            "behavior": "which checks the gate runs"
+          }
+        ],
+        "49833991f84c": [
+          {
+            "why": "crush-lint has no integration suite",
+            "verdict": "project",
+            "behavior": "which checks the gate runs"
+          }
+        ]
+      },
+      "scripts/ci/publish-jsr.sh": {
+        "91ea8182c1b5": [
+          {
+            "why": "crush-lint publishes rule objects typed by the plugin API, not zod schemas or Drizzle tables",
+            "verdict": "project",
+            "behavior": "what the JSR publish comment explains"
+          }
+        ]
+      },
+      "tsconfig.build.json": {
+        "d156748d01ce": [
+          {
+            "why": "crush-lint ships no test runners in its build, only the plugin and its rules",
+            "verdict": "project",
+            "behavior": "which files the published build carries"
+          }
+        ]
+      },
+      "tsconfig.json": {
+        "57a29383da5a": [
+          {
+            "why": "crush-lint keeps no Drizzle schema, so it has no drizzle.config.ts or planted fixtures to type-check or skip",
+            "verdict": "project",
+            "behavior": "which files crush-lint type-checks"
+          }
+        ],
+        "d2b3d00e1b4a": [
+          {
+            "why": "crush-lint tests read crush task meta types from @whaaaley/crush",
+            "verdict": "project",
+            "behavior": "type checking of meta fields in crush-lint tests"
+          }
+        ]
+      },
+      "vite.config.ts": {
+        "18321d1ac1c4": [
+          {
+            "why": "crush-lint has no stresses or parity modes",
+            "verdict": "project",
+            "behavior": "the test projects crush-lint runs"
+          }
+        ],
+        "2973de55c870": [
+          {
+            "why": "crush-lint fixtures are deliberate examples of what each rule reports, so lint leaves them out; it has no migrations",
+            "verdict": "project",
+            "behavior": "which files lint reads"
+          }
+        ],
+        "3351c48fa09e": [
+          {
+            "why": "crush-lint lints its own code with its own rules, which proves each rule on real code",
+            "verdict": "project",
+            "behavior": "which rules lint crush-lint"
+          }
+        ],
+        "3feef0bc12d2": [
+          {
+            "why": "crush-lint records itself with fixtures as entries and no step counts, since its tests are made one per fixture",
+            "verdict": "project",
+            "behavior": "the test projects crush-lint runs"
+          }
+        ],
+        "49a0351fa754": [
+          {
+            "why": "crush-lint has one unit project, no integration suite and no parity corpus or crush engine entries",
+            "verdict": "project",
+            "behavior": "the test projects crush-lint runs"
+          }
+        ],
+        "655f394165f3": [
+          {
+            "why": "crush-lint has no migrations, fixtures, tables, scopes port or skill to leave out of the format check",
+            "verdict": "project",
+            "behavior": "which files the format check reads"
+          }
+        ],
+        "a63d8bce6953": [
+          {
+            "why": "crush-lint records itself with the published crush, not crush source",
+            "verdict": "project",
+            "behavior": "the test projects crush-lint runs"
+          }
+        ],
+        "c7c76c2c9aea": [
+          {
+            "why": "crush-lint loads its own plugin to lint itself",
+            "verdict": "project",
+            "behavior": "which rules lint crush-lint"
+          }
+        ],
+        "e2aea4d8f1e5": [
+          {
+            "why": "crush-lint has no parity projects, so it resolves no parity folders",
+            "verdict": "project",
+            "behavior": "the test projects crush-lint runs"
+          }
+        ]
+      }
+    },
+    "patterns": {}
+  }
+}

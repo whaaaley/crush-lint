@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# The library's sagas run this in two phases: lint checks format, lint, types and structure, test runs the unit suite.
+set -euo pipefail
+
+case "${1:-}" in
+  lint)
+    vp run fmt
+    vp run lint
+    vp run typecheck
+    vp run konsistent
+    ;;
+  test)
+    vp run test:unit
+    ;;
+  *)
+    echo "usage: scripts/check lint|test" >&2
+    exit 2
+    ;;
+esac

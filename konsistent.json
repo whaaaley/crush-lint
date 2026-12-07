@@ -1,0 +1,24 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/npm/konsistent@1.0.0-beta.13/konsistent.schema.json",
+  "version": "v1",
+  "conventions": [
+    {
+      "name": "rules-tested",
+      "description": "Each rule keeps its test beside it, which runs it over its fixtures.",
+      "paths": ["src/rules/{rule}/{rule}.ts"],
+      "must": {
+        "haveType": "file",
+        "haveFiles": ["${rule}.test.ts"]
+      }
+    },
+    {
+      "name": "rules-have-fixtures",
+      "description": "Each rule keeps a folder of code it reports and a folder of code it passes.",
+      "paths": ["src/rules/{rule}/{rule}.ts"],
+      "must": {
+        "haveType": "file",
+        "haveFiles": ["fixtures/failing", "fixtures/good"]
+      }
+    }
+  ]
+}

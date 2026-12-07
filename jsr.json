@@ -1,0 +1,12 @@
+{
+  "name": "@whaaaley/crush-lint",
+  "version": "0.1.0",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/crush.plugin.ts"
+  },
+  "publish": {
+    "include": ["src", "LICENSE", "README.md"],
+    "exclude": ["src/**/*.test.ts", "src/**/*.testing.ts", "src/**/fixtures"]
+  }
+}

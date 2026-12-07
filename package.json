@@ -1,0 +1,54 @@
+{
+  "name": "@whaaaley/crush-lint",
+  "version": "0.1.0",
+  "description": "Oxlint plugin of crush rules for TypeScript that read the source alone",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whaaaley/crush-lint.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/crush.plugin.d.ts",
+      "default": "./dist/crush.plugin.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "vp run build",
+    "prepack": "vp run build",
+    "typecheck": "tsc -p .",
+    "lint": "vp lint --deny-warnings --report-unused-disable-directives",
+    "fmt": "vp fmt --check",
+    "konsistent": "konsistent",
+    "test:unit": "vp test --run --project unit",
+    "record": "vp test --run --mode record --project record --reporter @whaaaley/crush/reporter",
+    "record:related": "vp test related --run --mode record --project record --reporter @whaaaley/crush/reporter",
+    "judge": "vp test --run --mode judge --project judge --reporter @whaaaley/crush/reporter",
+    "judge:related": "vp test related --run --mode judge --project judge --reporter @whaaaley/crush/reporter",
+    "judge:redundant": "vp test --run --mode redundant --project judge --reporter @whaaaley/crush/reporter",
+    "questions": "vp test --run --mode questions --project questions --reporter default --reporter @whaaaley/crush/hints",
+    "questions:related": "vp test related --run --mode questions --project questions --reporter default --reporter @whaaaley/crush/hints"
+  },
+  "packageManager": "pnpm@10.18.0",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@whaaaley/crush": "^0.3.0-next.11",
+    "jsr": "^0.14.3",
+    "konsistent": "1.0.0-beta.13",
+    "typescript": "^7.0.2",
+    "vite-plus": "^1.9.0"
+  },
+  "homepage": "https://github.com/whaaaley/crush-lint#readme",
+  "bugs": {
+    "url": "https://github.com/whaaaley/crush-lint/issues"
+  },
+  "peerDependencies": {
+    "vite-plus": "^1.9.0"
+  }
+}
