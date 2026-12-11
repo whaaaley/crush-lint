@@ -36,70 +36,84 @@
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "32a01b1c2922": [
+        "0a927ad959fb": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "376f0c574fa1": [
+        "404075706a66": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "3bc3af1f8e7b": [
+        "4550757ffd7b": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "42622ef9c36b": [
+        "521ff83ada02": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "46fa2a2d0f26": [
+        "625753a05706": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "7785472c7d06": [
+        "6847cbae9aa0": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "7943b989e64a": [
+        "6b7e7ddcc4f4": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "7b11d1e84067": [
+        "6c8889f62a4a": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "94f1cbd24e6b": [
+        "710b7f919b78": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "95409246417f": [
+        "836353c626a7": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "8fddd7e10832": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "a84d60188c02": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
@@ -113,14 +127,21 @@
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "adadedf8d37a": [
+        "acdec749630b": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "c151a3bfd496": [
+        "ae93fb578bd0": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "b1470841330c": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
@@ -134,14 +155,28 @@
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "d17673e84edd": [
+        "ce5f906b3cb4": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
             "behavior": "what the README tells a crush-lint user and contributor"
           }
         ],
-        "f7930023f2be": [
+        "e6f5e155aad9": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "ed9ddb67dbe4": [
+          {
+            "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
+            "verdict": "project",
+            "behavior": "what the README tells a crush-lint user and contributor"
+          }
+        ],
+        "f09e3ff4c442": [
           {
             "why": "crush-lint is an Oxlint plugin of crush rules, not the mutation engine, so its README describes its own rules, usage and layout",
             "verdict": "project",
@@ -229,6 +264,24 @@
             "why": "crush-lint publishes rule objects typed by the plugin API, not zod schemas or Drizzle tables",
             "verdict": "project",
             "behavior": "what the JSR publish comment explains"
+          }
+        ]
+      },
+      "scripts/issues": {
+        "file": [
+          {
+            "why": "crush-lint runs no saga, so it has no saga issues or reviewer script",
+            "verdict": "project",
+            "behavior": "which tools crush-lint's own workflow runs"
+          }
+        ]
+      },
+      "scripts/review": {
+        "file": [
+          {
+            "why": "crush-lint runs no saga, so it has no saga issues or reviewer script",
+            "verdict": "project",
+            "behavior": "which tools crush-lint's own workflow runs"
           }
         ]
       },
